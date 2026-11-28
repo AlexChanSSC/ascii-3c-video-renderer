@@ -11,8 +11,8 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$SCRIPT_DIR"
 
 # Default paths / 預設輸入與輸出路徑
-INPUT_VIDEO="${1:-MiniMax_H3_00023_.mp4}"
-OUTPUT_VIDEO="${2:-MiniMax_H3_00023_ascii_3c_4k.mp4}"
+INPUT_VIDEO="${1:-input_video.mp4}"
+OUTPUT_VIDEO="${2:-output_video_ascii_3c_4k.mp4}"
 
 # 3 custom colors + pure white characters on black background
 # 自訂 3 色（青、桃紅、暖黃），高亮處自動轉為純白字元
